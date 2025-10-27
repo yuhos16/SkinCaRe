@@ -12,7 +12,7 @@
 Most dermatology datasets offer only class labels, limiting transparency and clinical utility. **SkinCaRe** provides both descriptive captions and structured reasoning, enabling training and evaluation of models that can **describe** findings and **explain** diagnoses.
 
 ---
-![Workflow Diagram](SkinCaRe/DermCARE_workflow.jpg)
+![Workflow Diagram](DermCARE_workflow.jpg)
 
 ## Dataset Components
 
