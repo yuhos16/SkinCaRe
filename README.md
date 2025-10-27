@@ -12,7 +12,7 @@ tags:
 - reasoning
 - dermatology
 size_categories:
-- 10K<n<100K
+- 1K<n<10K
 extra_gated_prompt: >-
   ### SkinCaRE USE AGREEMENT By registering for downloads from the SkinCaRE
   Dataset, you are agreeing to this Research Use Agreement.
