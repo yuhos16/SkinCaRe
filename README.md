@@ -126,9 +126,6 @@ Most dermatology datasets offer only class labels, limiting transparency and cli
 - CoT (English): `SkinCoT/EN/<disease_class>/<image>.jpg.txt`
 - CoT (Chinese): `SkinCoT/ZH/<disease_class>/<image>.jpg.txt`
 
-**One-to-one pairing rule**
-- `<image>.txt` 与同名 `<image>.jpg` 一一对应（仅扩展名不同，目录的 `<disease_class>` 也保持一致）。
-
 **Examples**
 - Image: `SkinCoT/images/Urticaria Hives/dermagraphism-32.jpg`  
   CoT-EN: `SkinCoT/EN/Urticaria Hives/dermagraphism-32.jpg.txt`  
