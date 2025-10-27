@@ -24,9 +24,16 @@ Most dermatology datasets offer only class labels, limiting transparency and cli
 - **3,041 image–text pairs**, clinician-reviewed on six axes: Accuracy, Safety, Medical Groundedness, Clinical Coverage, Reasoning Coherence, Description Precision  
 - **Structure**
 - SkinCoT/
-├─ images/<disease_class>/.jpg
-└─ EN/<disease_class>/.txt    # CoT narrative; filename matches image
-└─ ZH/<disease_class>/.txt 
+├─ images/
+│  └─ <disease_class>/
+│     └─ <image>.jpg
+├─ EN/
+│  └─ <disease_class>/
+│     └─ <image>.txt
+└─ ZH/
+   └─ <disease_class>/
+      └─ <image>.txt
+  
 ## 🔓 Access & License
 - Repository: https://huggingface.co/datasets/yuhos16/SkinCaRe  
 - License: CC-BY-4.0  
