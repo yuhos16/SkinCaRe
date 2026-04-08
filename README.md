@@ -142,4 +142,14 @@ Most dermatology datasets offer only class labels, limiting transparency and cli
 - Research on medical explainability and trustworthy AI
 
 ## 📚 Citation
-*Citation coming soon (to be updated upon publication).*
+- If you find SkinCaRe helpful for your research, please consider citing:
+```bibtex
+@misc{shen2025skincaremultimodaldermatologydataset,
+      title={SkinCaRe: A Multimodal Dermatology Dataset Annotated with Medical Caption and Chain-of-Thought Reasoning}, 
+      author={Yuhao Shen and Liyuan Sun and Yan Xu and Wenbin Liu and Shuping Zhang and Shawn Afvari and Zhongyi Han and Jiaoyan Song and Yongzhi Ji and Tao Lu and Xiaonan He and Xin Gao and Juexiao Zhou},
+      year={2025},
+      eprint={2405.18004},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2405.18004}, 
+}```
