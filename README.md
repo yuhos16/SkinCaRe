@@ -152,4 +152,5 @@ Most dermatology datasets offer only class labels, limiting transparency and cli
       archivePrefix={arXiv},
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2405.18004}, 
-}```
+}
+```
