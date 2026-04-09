@@ -1,6 +1,8 @@
 
 # SkinCaRe: A Multimodal Dermatology Dataset with Medical Captions and Chain-of-Thought Reasoning
 
+[![arXiv](https://img.shields.io/badge/arXiv-2405.18004-b31b1b.svg)](https://arxiv.org/abs/2405.18004)
+
 **SkinCaRe** bridges the gap between what models *see* and how they *reason*. It combines  
 - **SkinCAP** — dermatologist-authored, observation-first captions  
 - **SkinCoT** — clinician-certified, hierarchical Chain-of-Thought (CoT) diagnostic narratives  
@@ -10,7 +12,7 @@
 ## 🧭 Overview
 Most dermatology datasets offer only class labels, limiting transparency and clinical utility. **SkinCaRe** provides both descriptive captions and structured reasoning, enabling models to **describe** findings and **explain** diagnoses.
 
-![Workflow Diagram](DermCARE_workflow.jpg)
+![Workflow Diagram](workflow.jpg)
 
 ## 📦 Dataset Components
 
